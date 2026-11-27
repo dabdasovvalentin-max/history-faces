@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Семь фотографий из Вилюйского краеведческого музея имени П.Х. Староватова: старый город, торговые дома и люди, оставившие след в истории Вилюйска.">
+  <title>История в лицах — Вилюйск в фотографиях</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="scroll-progress" data-progress aria-hidden="true"></div>
+
+  <a class="skip-link" href="#story" data-skip-link>Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#hero" data-brand>Наследие</a>
+
+      <nav class="site-nav" id="site-navigation" data-nav aria-label="Основная навигация">
+        <ul></ul>
+      </nav>
+
+      <div class="lang-switcher" data-lang-switcher role="group" aria-label="Язык сайта"></div>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="hero" data-section="hero"></section>
+    <section class="section section-intro" id="story" data-section="intro"></section>
+    <section class="section section-timeline" id="timeline" data-section="timeline"></section>
+    <section class="section section-timeline" id="timeline" data-section="timeline"></section>
+    <section class="section section-school" id="school" data-section="school"></section>
+    <section class="section section-gallery" id="gallery" data-section="gallery"></section>
+    <section class="section section-gallery" id="gallery" data-section="gallery"></section>
+    <section class="section section-video" id="video" data-section="video"></section>
+    <section class="section section-quote" id="quote" data-section="quote"></section>
+    <section class="section section-closing" id="closing" data-section="closing"></section>
+  </main>
+
+  <footer class="site-footer" data-section="footer"></footer>
+
+  <dialog class="lightbox" data-lightbox aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" type="button" data-lightbox-close aria-label="Закрыть">
+        <span aria-hidden="true"></span>
+      </button>
+      <img class="lightbox-image" data-lightbox-image alt="">
+      <div class="lightbox-footer">
+        <p class="lightbox-caption" id="lightbox-caption" data-lightbox-caption></p>
+        <div class="lightbox-controls">
+          <button class="lightbox-btn" type="button" data-lightbox-prev aria-label="Предыдущее фото">
+            <span aria-hidden="true">←</span>
+          </button>
+          <span class="lightbox-counter" data-lightbox-counter></span>
+          <button class="lightbox-btn" type="button" data-lightbox-next aria-label="Следующее фото">
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript-note">Для отображения экспозиции включите JavaScript.</p>
+  </noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

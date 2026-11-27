@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dfe0cd"/>
+      <stop offset="1" stop-color="#a9b295"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d9a77"/>
+      <stop offset="1" stop-color="#677556"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="80" y="80" width="1040" height="740" fill="#f4f1e2" stroke="#8f9878" stroke-width="2"/>
+  <rect x="110" y="110" width="980" height="680" fill="#e9e7d3"/>
+  <circle cx="860" cy="300" r="110" fill="#f0dfae" opacity="0.9"/>
+  <path d="M110 660 C 300 600 430 640 600 650 C 780 660 900 610 1090 640 L1090 790 L110 790 Z" fill="url(#hill)"/>
+  <path d="M380 640 L380 470 L560 350 L740 470 L740 640 Z" fill="#6f5a41"/>
+  <path d="M350 480 L560 330 L770 480" fill="none" stroke="#4f3f2e" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="520" y="520" width="80" height="120" fill="#efe4cc"/>
+  <rect x="430" y="520" width="60" height="60" fill="#d9c9a8"/>
+  <rect x="630" y="520" width="60" height="60" fill="#d9c9a8"/>
+  <path d="M770 610 q 60 -80 130 -30 M850 630 q 40 -50 90 -20" stroke="#4f5d42" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <text x="1080" y="770" text-anchor="end" font-family="Georgia, serif" font-size="56" fill="#7d8a68" opacity="0.9">02</text>
+</svg>

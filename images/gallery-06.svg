@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a342d"/>
+      <stop offset="1" stop-color="#17130f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e6c17c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e6c17c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7eeda"/>
+      <stop offset="1" stop-color="#ddcdb0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="80" y="80" width="1040" height="740" fill="none" stroke="#8c7149" stroke-width="2"/>
+  <circle cx="600" cy="420" r="330" fill="url(#glow)"/>
+  <path d="M600 330 C 470 270 330 280 230 330 L230 670 C 330 620 470 610 600 670 Z" fill="url(#page)"/>
+  <path d="M600 330 C 730 270 870 280 970 330 L970 670 C 870 620 730 610 600 670 Z" fill="#eee2ca"/>
+  <path d="M600 330 L600 670" stroke="#b49a72" stroke-width="4"/>
+  <path d="M290 380 C 380 350 480 350 545 380 M290 430 C 380 400 480 400 545 430 M290 480 C 380 450 480 450 545 480 M655 380 C 720 350 820 350 910 380 M655 430 C 720 400 820 400 910 430 M655 480 C 720 450 820 450 910 480" stroke="#b9a17b" stroke-width="5" opacity="0.55" stroke-linecap="round"/>
+  <text x="1080" y="770" text-anchor="end" font-family="Georgia, serif" font-size="56" fill="#c6a15b" opacity="0.9">06</text>
+</svg>

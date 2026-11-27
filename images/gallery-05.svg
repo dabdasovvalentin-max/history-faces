@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ded3cf"/>
+      <stop offset="1" stop-color="#a89694"/>
+    </linearGradient>
+    <linearGradient id="oval" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe4d5"/>
+      <stop offset="1" stop-color="#d2bfa9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="80" y="80" width="1040" height="740" fill="#f6f0e8" stroke="#9c8580" stroke-width="2"/>
+  <rect x="110" y="110" width="980" height="680" fill="#ebe0d8"/>
+  <ellipse cx="600" cy="450" rx="260" ry="320" fill="#cbb6a4"/>
+  <ellipse cx="600" cy="450" rx="232" ry="292" fill="url(#oval)"/>
+  <circle cx="600" cy="380" r="105" fill="#a98e7a"/>
+  <path d="M430 700 C 440 570 510 520 600 520 C 690 520 760 570 770 700 Z" fill="#a98e7a"/>
+  <path d="M520 360 q 80 -60 160 0" fill="none" stroke="#8a6f5d" stroke-width="12" stroke-linecap="round" opacity="0.5"/>
+  <text x="1080" y="770" text-anchor="end" font-family="Georgia, serif" font-size="56" fill="#9c8580" opacity="0.9">05</text>
+</svg>
